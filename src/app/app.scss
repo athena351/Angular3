@@ -1,0 +1,35 @@
+
+.cardParent{
+
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    .card{
+    width: 300px;
+    height: 400px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    img{
+        width: 280px;
+        height: 200px;
+        object-fit: contain;
+        border: 1px solid rgb(206, 204, 204);
+        border-radius: 10px;
+    }
+    h1{
+        text-align: center;
+    }
+    p{
+        font-size: 20px;
+    }
+
+}
+}
